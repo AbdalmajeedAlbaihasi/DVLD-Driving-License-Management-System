@@ -371,7 +371,7 @@ public partial class DVLDContext : DbContext
         modelBuilder.Entity<User>(entity =>
         {
             entity.Property(e => e.UserId).HasColumnName("UserID");
-            entity.Property(e => e.Password).HasMaxLength(20);
+            entity.Property(e => e.Password).HasMaxLength(255);
             entity.Property(e => e.PersonId).HasColumnName("PersonID");
             entity.Property(e => e.UserName).HasMaxLength(20);
 
