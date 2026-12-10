@@ -42,4 +42,4 @@ This project was developed to practice full-stack .NET development, layered arch
 
 Watch the full 8-minute demonstration of the DVLD system.
 
-[Watch Project Demo](https://www.youtube.com/watch?v=mURyaRYmM0w&list=PLaFzfwmPR7_LlpcyBEOZBrYpZv3MppZNB)
+[Watch Project Demo](https://youtu.be/n1XF8vj7CCg?si=ss9u-9GQCh6VQ627)
